@@ -24,6 +24,6 @@ public:
 private:
 	int m_grid_position;
 	float m_skill_rating;
-    std::string m_name;
-    Team::Team m_team;
+	std::string m_name;
+	Team::Team m_team;
 };
